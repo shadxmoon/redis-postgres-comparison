@@ -11,5 +11,5 @@
 
 
 в докере
-docker run -d --name my-redis -p 6379:6379 redis 
-go mod init db-benchmark
+♥ docker run -d --name my-redis -p 6379:6379 redis 
+♥ go mod init db-benchmark
