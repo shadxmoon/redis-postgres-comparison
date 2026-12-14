@@ -14,6 +14,10 @@
 ♥ docker run -d --name my-redis -p 6379:6379 redis 
 ♥ go mod init db-benchmark
 
+
+
+как оно работает ?!!!
+
 ================ РЕЗУЛЬТАТЫ ================
 PostgreSQL | ЗАПИСЬ: 16.429625s (609 оп/сек)
 PostgreSQL | ЧТЕНИЕ: 3.401277s (2940 оп/сек)
